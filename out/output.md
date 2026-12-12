@@ -1,13 +1,13 @@
-# Personalized Daily ArXiv Papers 2026-12-09
+# Personalized Daily ArXiv Papers 2026-12-11
 
 | *[gpt-5]*   | Prompt   | Completion   | Total   |
 |:-----------:|:--------:|:------------:|:-------:|
 | **Token**   | 0        | 0            | 0       |
 | **Cost**    | $0.0     | $0.0         | $0.0    |
 
-Total arXiv papers: 333
+Total arXiv papers: 766
 
-Total scanned papers: 51
+Total scanned papers: 495
 
 Total relevant papers: 0
 
